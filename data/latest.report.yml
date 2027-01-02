@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T05:57:32Z
+  collectedAt: 2027-01-02T05:27:45Z
 timeline:
   created: 2025-03-07
   lastCommit: 2025-06-05
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 2349
+  star: 2348
   watcher: 18
   fork: 350
   release: 0
@@ -27,7 +27,7 @@ language:
 totalBytes: 11548
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -43,7 +43,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 1
@@ -51,7 +51,7 @@ recent:
     openIssue: 1
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 1
@@ -59,7 +59,7 @@ recent:
     openIssue: 1
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 7
@@ -67,7 +67,7 @@ recent:
     openIssue: 2
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 2
     openPR: 10
@@ -83,7 +83,7 @@ total:
   commit: 22
 ---
 path: /home/runner/.x-repo/github.com/financial-datasets/mcp-server
-collectedAt: 2027-01-01T05:57:32Z
+collectedAt: 2027-01-02T05:27:46Z
 loc:
   Python:
     code: 241
